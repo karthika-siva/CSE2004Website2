@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Tracker vs S&P 500</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Portfolio vs S&P 500</h1>
+    <p class="subtitle">Compare your custom portfolio performance to the S&P 500</p>
+
+  <form id="portfolio-form">
+    <div class="ticker-row">
+      <input type="text" id="ticker-input" placeholder="Enter ticker (e.g. AAPL)" />
+      <button type="button" id="add-btn">Add</button>
+    </div>
+
+    <div class="date-row">
+      <label>
+        Start:
+        <input type="date" id="start-date" />
+      </label>
+      <label>
+        End:
+        <input type="date" id="end-date" />
+      </label>
+    </div>
+
+    <button type="submit">Compare</button>
+  </form>
+
+    <div id="tickers-list"></div>
+    <p id="error-message" class="error"></p>
+
+    <canvas id="portfolio-chart"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

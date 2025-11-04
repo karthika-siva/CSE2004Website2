@@ -1,0 +1,75 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f8f9fa;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 700px;
+  margin: 2rem auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+input, button {
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+#tickers-list {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.ticker {
+  display: inline-block;
+  background: #e9ecef;
+  padding: 0.3rem 0.7rem;
+  border-radius: 20px;
+  margin: 0.2rem;
+}
+
+.error {
+  color: red;
+  text-align: center;
+}
+
+canvas {
+  width: 100%;
+  height: 400px;
+}
+
